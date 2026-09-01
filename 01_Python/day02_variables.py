@@ -16,6 +16,7 @@ print("Name : ", name)
 print("Age : ", age)
 print("College : ", college)
 print("CGPA : ", cgpa)
+print()
 
 # ------------------------------------------
 # Program 2 : Data Types
