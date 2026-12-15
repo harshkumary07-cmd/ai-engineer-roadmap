@@ -11,4 +11,3 @@ This repository documents my journey to become an AI Engineer.
 - Build Production AI Systems
 - Crack AI/ML Internships and Placements
 
-Started: July 2026
